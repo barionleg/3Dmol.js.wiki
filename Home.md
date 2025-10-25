@@ -17,4 +17,14 @@ https://barionleg.github.io/3Dmol.js/tests/webpages/sphere-crash-repro.html
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/10c28b25-ab25-48b2-b064-3c79eabd393b" />
 
 
+https://barionleg.github.io/3Dmol.js/examples/module.html
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/6fcf38e5-f401-4ce8-8397-de9dac417e28" />
+
+
+https://barionleg.github.io/3Dmol.js/tests/UI/example.html
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/f2799706-6533-448a-962f-d3f337721d92" />
+
+
 
